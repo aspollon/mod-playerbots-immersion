@@ -136,7 +136,7 @@ namespace CityLife
 
     bool HumanBehavior::IsEligible(Player* player) const
     {
-        if (!player || !player->GetSession() || player->GetSession()->IsLoggingOut() ||
+        if (!player || !player->GetSession() || player->GetSession()->isLogingOut() ||
             !player->IsInWorld() || !player->IsAlive() || player->IsBeingTeleported() ||
             !player->GetMap() || !player->GetMap()->IsWorldMap() || player->GetMap()->Instanceable() ||
             player->InBattleground() ||
