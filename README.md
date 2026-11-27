@@ -45,6 +45,14 @@ Legendary residents use the previous equipment system: enchanted/gemmed BiS armo
 actual iconic legendary weapons and a Swift Spectral Tiger mount appearance. No transmog integration
 is required. Original equipment is restored when the role ends.
 
+## Human behavior
+
+From City Life's update of 27 October 2026: ordinary residents now and then inspect a nearby player, draw or sheathe
+their weapons, and, when switched on, sit down for a moment or walk with a companion pet. Only bots near a real player
+and out of combat do this; combat wakes them at once. Settings: `CityLife.HumanBehavior.*` in
+`mod_playerbots_immersion.conf` (sitting and companions are off by default), details in `docs/HUMAN_BEHAVIOR.md`.
+PvP Life also leaves players in Wintergrasp's battle alone.
+
 ## Fishing Life
 
 Fishing has its own component, config section **11** and `FishingLife.*` options. Set
